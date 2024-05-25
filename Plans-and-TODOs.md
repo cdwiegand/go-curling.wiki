@@ -1,3 +1,4 @@
-- Implement `wget` replacement/command line
+- Consider implementing `wget` replacement/command line
 - Complete as much as possible from normal curl
 - Test cli output of curl, not just response from remote server comparison
+- Parse username/password out of URL to put into authentication header
