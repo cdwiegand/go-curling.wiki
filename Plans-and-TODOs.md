@@ -1,0 +1,3 @@
+- Implement `wget` replacement/command line
+- Complete as much as possible from normal curl
+- Test cli output of curl, not just response from remote server comparison
